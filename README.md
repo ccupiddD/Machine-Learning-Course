@@ -92,15 +92,4 @@ ML-2-clustering/
 
 ---
 
-## วิธีติดตั้งและรันโค้ด (How to Run)
 
-1. วางไฟล์ `ptbdb_normal.csv` และ `ptbdb_abnormal.csv` ไว้ในโฟลเดอร์หลักของงาน
-2. ติดตั้งไลบรารีที่จำเป็น:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. รันไฟล์หลักเพื่อประมวลผลทั้งหมดรวดเดียว:
-   ```bash
-   python k_cluster_run.py
-   ```
-   *(หรือสามารถรันแยกทีละไฟล์ เช่น `python load_data.py`, `python preprocess.py` เพื่อเช็กผลลัพธ์ทีละขั้นตอนได้เช่นกัน)*
