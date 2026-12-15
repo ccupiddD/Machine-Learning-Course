@@ -1,0 +1,6 @@
+Metric,Score
+Silhouette Score (ยิ่งใกล้ 1 ยิ่งดี),0.3522
+Davies-Bouldin Index (ยิ่งใกล้ 0 ยิ่งดี),1.3888
+Calinski-Harabasz Index (ยิ่งสูงยิ่งดี),3821.65
+Adjusted Rand Index (ARI),-0.0325
+Normalized Mutual Information (NMI),0.0227
